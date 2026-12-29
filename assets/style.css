@@ -399,3 +399,12 @@ dialog img {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==================================================
+   16. PROJECT DETAIL FEATURES
+================================================== */
+
+.project-detail-features {
+  white-space: pre-line;
+  line-height: 1.8;
+}
