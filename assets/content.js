@@ -682,7 +682,7 @@ const DATA = {
         "During development, the team encountered several challenges, including suboptimal application performance due to limited VPS RAM capacity and database latency when Supabase was hosted in Mumbai. Other issues involved UI/UX improvements and difficulties uploading question images. The team addressed these challenges by upgrading the VPS specifications, moving the database location to Singapore, improving the interface, and refining the question upload process."
         )
     }
-    }
+    },
 
 
 
