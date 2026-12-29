@@ -613,7 +613,7 @@ function detail(project) {
         <p class="${key === "features" ? "project-detail-features" : ""}">
             ${
             t(
-                p.detail[key] ||
+                project.detail[key] ||
                 (
                 key === "overview"
                     ? p.desc
