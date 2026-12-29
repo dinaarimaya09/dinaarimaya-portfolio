@@ -752,32 +752,96 @@ const DATA = {
     // 4. WEBSITE SDN 2 KREBET
     // --------------------------------------------------
 
+    
     {
-      slug: "sdn2krebet",
+    slug: "sdn2krebet",
 
-      name: "Website SDN 2 Krebet",
+    name: "Website SDN 2 Krebet",
 
-      categories: [
-        "Web Development"
-      ],
+    categories: [
+        "Web Development",
+        "Education Technology"
+    ],
 
-      label: "Web / Education",
+    label: "Web Application / School Profile",
 
-      desc: L(
-        "Website profil sekolah untuk menyajikan informasi dan layanan digital sekolah.",
-        "A school profile website presenting school information and digital services."
-      ),
+    desc: L(
+        "Website profil sekolah yang dikembangkan untuk mempermudah masyarakat memperoleh informasi mengenai SDN 2 Krebet melalui media digital.",
+        "A school profile website developed to make information about SDN 2 Krebet more accessible to the public through digital media."
+    ),
 
-      stack: [],
+    stack: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "Laravel"
+    ],
 
-      image: "",
-      gallery: [],
+    image: "assets/sdn2krebet/sdn2krebet1.jpg",
 
-      demo: "",
-      repo: "",
+    gallery: [
+    "assets/sdn2krebet/sdn2krebet1.jpg",
+    "assets/sdn2krebet/sdn2krebet2.jpg",
+    "assets/sdn2krebet/sdn2krebet3.jpg",
+    "assets/sdn2krebet/sdn2krebet4.jpg",
+    "assets/sdn2krebet/sdn2krebet5.jpg",
+    "assets/sdn2krebet/sdn2krebet6.jpg",
+    "assets/sdn2krebet/sdn2krebet7.jpg"
+    ],
 
-      detail: {}
+    demo: "",
+
+    repo: "https://github.com/arrayyandaffa/projecakhirpemweb",
+
+    detail: {
+        overview: L(
+        "Website SDN 2 Krebet merupakan website profil sekolah yang dikembangkan sebagai bagian dari tugas perkuliahan semester pertama sekaligus memenuhi kebutuhan mitra. Website ini menyediakan berbagai informasi mengenai identitas, lingkungan, tenaga pendidik, peserta didik, serta kegiatan sekolah agar lebih mudah diakses oleh masyarakat.",
+        "The SDN 2 Krebet website is a school profile website developed as part of a first-semester university project and to address a partner school's needs. It provides information about the school's identity, environment, teaching staff, students, and activities, making it more accessible to the public."
+        ),
+
+        background: L(
+        "Informasi mengenai sekolah terkadang sulit ditemukan oleh masyarakat melalui internet. Calon orang tua siswa maupun masyarakat umum mungkin membutuhkan informasi tertentu, seperti profil sekolah, visi dan misi, tenaga pendidik, hingga kegiatan sekolah. Oleh karena itu, dibutuhkan media digital yang dapat menyajikan informasi sekolah secara lebih terpusat dan mudah diakses.",
+        "School information can sometimes be difficult for the public to find online. Prospective parents and the wider community may need details such as the school's profile, vision and mission, teaching staff, and activities. Therefore, a digital platform was needed to present school information in a centralized and accessible way."
+        ),
+
+        problem: L(
+        "Belum tersedianya media informasi digital yang menyajikan berbagai informasi SDN 2 Krebet secara terpusat membuat masyarakat kesulitan memperoleh gambaran lengkap mengenai sekolah. Informasi dasar seperti profil, struktur organisasi, data guru, dan kegiatan sekolah perlu disediakan agar dapat diakses tanpa harus mencari informasi secara terpisah.",
+        "The lack of a centralized digital information platform made it difficult for the public to obtain a complete overview of SDN 2 Krebet. Basic information such as the school profile, organizational structure, teacher data, and school activities needed to be made available without requiring users to search across separate sources."
+        ),
+
+        solution: L(
+        "Mengembangkan website profil sekolah yang menyatukan berbagai informasi SDN 2 Krebet dalam satu platform. Website dirancang dari awal dengan tampilan modern yang menyesuaikan identitas visual dan logo sekolah, serta menyediakan halaman informasi yang dapat diakses oleh calon orang tua siswa dan masyarakat umum.",
+        "Developed a school profile website that brings various types of information about SDN 2 Krebet together on one platform. The website was designed from scratch with a modern appearance that follows the school's visual identity and logo, providing accessible information for prospective parents and the wider community."
+        ),
+
+        features: L(
+        "• Beranda: menampilkan halaman utama dan informasi pengantar sekolah.\n• Profil sekolah: menyajikan informasi umum mengenai SDN 2 Krebet.\n• Tentang sekolah: menyediakan informasi lebih lanjut mengenai sekolah.\n• Visi dan misi: menampilkan arah dan tujuan penyelenggaraan pendidikan sekolah.\n• Struktur organisasi: menyajikan susunan organisasi sekolah.\n• Akreditasi: menampilkan informasi akreditasi sekolah.\n• Data guru dan tenaga kependidikan: menyajikan informasi tenaga pendidik dan kependidikan.\n• Data siswa: menampilkan informasi peserta didik kelas 1 hingga kelas 6.\n• Galeri kegiatan: mendokumentasikan berbagai kegiatan sekolah melalui foto.\n• Kontak dan lokasi: menyediakan informasi kontak serta lokasi sekolah melalui Google Maps.",
+        "• Home: presents the main page and introductory school information.\n• School profile: provides general information about SDN 2 Krebet.\n• About the school: presents additional information about the school.\n• Vision and mission: outlines the school's educational direction and objectives.\n• Organizational structure: displays the school's organizational structure.\n• Accreditation: presents the school's accreditation information.\n• Teacher and educational staff data: provides information about teaching and educational personnel.\n• Student data: displays student information from grades 1 through 6.\n• Activity gallery: documents various school activities through photographs.\n• Contact and location: provides contact information and the school's location through Google Maps."
+        ),
+
+        stack: L(
+        "Website dikembangkan menggunakan HTML, CSS, dan JavaScript untuk membangun antarmuka, serta PHP dengan framework Laravel untuk mendukung pengembangan aplikasi web. Tools yang digunakan selama pengerjaan meliputi Visual Studio Code, GitHub, dan XAMPP.",
+        "The website was developed using HTML, CSS, and JavaScript for the interface, along with PHP and the Laravel framework for web application development. Tools used during development included Visual Studio Code, GitHub, and XAMPP."
+        ),
+
+        role: L(
+        "Berperan sebagai anggota tim pengembang yang terdiri dari tiga orang dengan pembagian tanggung jawab pada bagian frontend, backend, dan database. Berkontribusi dalam pengembangan awal website, penyelarasan tampilan dengan identitas visual sekolah, serta membantu memastikan hasil pengembangan dapat digunakan sesuai kebutuhan mitra. Setiap anggota juga saling membantu ketika menghadapi kendala selama pengerjaan.",
+        "Worked as a member of a three-person development team, with responsibilities divided across frontend, backend, and database development. Contributed to the initial website development, aligned the interface with the school's visual identity, and helped ensure the website met the partner's needs. Team members also supported one another in addressing development challenges."
+        ),
+
+        process: L(
+        "Proyek dimulai dengan mengidentifikasi kebutuhan informasi sekolah dan melakukan wawancara bersama pihak mitra melalui Google Meet. Berdasarkan kebutuhan tersebut, tim menyusun rancangan website dan mulai mengembangkan antarmuka, backend, serta pengelolaan data. Selama proses pengerjaan, terdapat penambahan kebutuhan dari pihak sekolah, seperti informasi guru, tenaga kependidikan, siswa, akreditasi, dan integrasi lokasi melalui Google Maps. Pengembangan dilakukan secara kolaboratif hingga website selesai dan dapat digunakan.",
+        "The project began by identifying the school's information needs and conducting an interview with the partner through Google Meet. Based on these requirements, the team planned the website and began developing the interface, backend, and data management. During development, the school requested additional information, including teacher, educational staff, student, and accreditation data, as well as Google Maps location integration. The team worked collaboratively until the website was completed and ready for use."
+        ),
+
+        challenges: L(
+        "Sebagai proyek pengembangan website pada semester pertama, tantangan utama adalah masih terbatasnya pengalaman dalam pemrograman web, penggunaan Laravel, serta pengelolaan kode melalui GitHub. Proses pengerjaan juga membutuhkan penyesuaian terhadap kebutuhan tambahan dari pihak sekolah. Kendala tersebut diatasi melalui diskusi bersama anggota tim, konsultasi dengan dosen, serta memanfaatkan AI sebagai sarana belajar dan membantu memahami permasalahan teknis.",
+        "As an early university web development project, the main challenges involved limited experience in web programming, Laravel, and code management using GitHub. The development process also required adjustments to additional requirements from the school. These challenges were addressed through discussions with team members, consultations with the lecturer, and the use of AI as a learning resource to better understand technical issues."
+        )
     }
+    },
+
 
   ],
 
