@@ -583,6 +583,7 @@ const DATA = {
     // 1. EDVORA.FUN
     // --------------------------------------------------
 
+    
     {
     slug: "edvora",
     name: "Edvora.fun",
@@ -596,14 +597,13 @@ const DATA = {
     label: "Web Application / Education Technology",
 
     desc: L(
-        "Platform pembelajaran dan latihan UTBK berbasis web untuk siswa kelas 12 SMA. Edvora menyediakan latihan soal berdasarkan tujuh subtes UTBK, beberapa mode pengerjaan, pembahasan, serta fitur pemantauan perkembangan belajar. Platform ini juga dilengkapi halaman pengelolaan bank soal dan generator soal berbantuan AI untuk admin.",
-        "A web-based UTBK learning and practice platform for 12th-grade high school students. Edvora provides practice questions across seven UTBK subtests, multiple practice modes, answer explanations, and learning progress tracking. It also includes question bank management and an AI-assisted question generator for administrators."
+        "Platform pembelajaran dan latihan UTBK berbasis web yang dikembangkan sebagai proyek mata kuliah Big Data. Edvora menyediakan latihan soal, simulasi, try out, serta evaluasi perkembangan belajar untuk membantu siswa kelas 12 SMA mempersiapkan UTBK.",
+        "A web-based UTBK learning and practice platform developed as part of a Big Data course project. Edvora provides practice questions, simulations, tryouts, and learning progress evaluations to help 12th-grade students prepare for the UTBK."
     ),
 
     stack: [
         "Laravel",
         "React.js",
-        "Inertia.js",
         "TypeScript",
         "Tailwind CSS",
         "PostgreSQL",
@@ -638,69 +638,52 @@ const DATA = {
 
     detail: {
         overview: L(
-        "Edvora.fun merupakan proyek pengembangan platform pembelajaran UTBK berbasis web yang dikerjakan sebagai bagian dari mata kuliah Big Data. Platform ini dirancang untuk membantu siswa kelas 12 SMA mempersiapkan UTBK melalui latihan soal, simulasi, dan evaluasi hasil belajar.",
-        "Edvora.fun is a web-based UTBK learning platform developed as part of a Big Data course project. It was designed to help 12th-grade high school students prepare for the UTBK through practice questions, simulations, and learning progress evaluation."
+        "Edvora.fun merupakan platform pembelajaran dan latihan UTBK berbasis web yang dikembangkan sebagai proyek mata kuliah Big Data. Platform ini dirancang untuk membantu siswa kelas 12 SMA dalam mempersiapkan UTBK melalui latihan soal, simulasi, try out, dan pemantauan perkembangan belajar.",
+        "Edvora.fun is a web-based UTBK learning and practice platform developed as part of a Big Data course project. It is designed to help 12th-grade students prepare for the UTBK through practice questions, simulations, tryouts, and learning progress tracking."
         ),
 
-        features: [
-        L(
-            "Beranda dan Dashboard Siswa: Menampilkan ringkasan aktivitas belajar, akses ke fitur latihan, tryout, dan rekomendasi latihan berdasarkan subtes.",
-            "Student Dashboard: Displays learning activity summaries, access to practice and tryout features, and practice recommendations by subtest."
+        background: L(
+        "Pengembangan Edvora dilatarbelakangi oleh kebutuhan siswa dalam mempersiapkan UTBK. Persiapan tersebut membutuhkan latihan soal yang terarah dan konsisten, media latihan yang fleksibel serta mudah diakses, dan evaluasi hasil latihan untuk mengetahui kemampuan serta perkembangan belajar.",
+        "Edvora was developed in response to students' needs when preparing for the UTBK. Preparation requires structured and consistent practice, flexible and accessible learning media, and practice evaluations to understand students' abilities and learning progress."
         ),
-        L(
-            "Tujuh Subtes UTBK: Mencakup Penalaran Umum, Pengetahuan dan Pemahaman Umum, Pemahaman Bacaan dan Menulis, Pengetahuan Kuantitatif, Literasi Bahasa Indonesia, Literasi Bahasa Inggris, dan Penalaran Matematika.",
-            "Seven UTBK Subtests: Covers General Reasoning, General Knowledge and Understanding, Reading and Writing Comprehension, Quantitative Knowledge, Indonesian Literacy, English Literacy, and Mathematical Reasoning."
+
+        problem: L(
+        "Siswa membutuhkan sarana latihan UTBK yang dapat digunakan secara fleksibel dan menyediakan latihan dari berbagai subtes. Selain itu, siswa memerlukan evaluasi untuk mengetahui hasil pengerjaan, memahami kemampuan pada setiap subtes, dan mengidentifikasi materi yang masih perlu dipelajari kembali.",
+        "Students need a flexible platform for UTBK practice that provides questions across different subtests. They also need evaluations to review their results, understand their performance in each subtest, and identify topics that require further study."
         ),
-        L(
-            "Beragam Mode Latihan: Menyediakan latihan fleksibel, remedial, simulasi, dan tryout untuk mendukung kebutuhan belajar siswa.",
-            "Multiple Practice Modes: Provides flexible practice, remedial practice, simulation, and tryout modes to support different learning needs."
+
+        solution: L(
+        "Edvora dikembangkan sebagai platform latihan UTBK yang mengintegrasikan berbagai mode pengerjaan soal, try out, pembahasan, dan pemantauan perkembangan belajar. Platform ini juga dilengkapi gamifikasi untuk memberikan pengalaman belajar yang lebih interaktif serta fitur generator soal berbantuan Large Language Model untuk membantu editor menambahkan soal.",
+        "Edvora was developed as a UTBK practice platform integrating multiple question-solving modes, tryouts, explanations, and learning progress tracking. It also includes gamification to provide a more interactive learning experience and a Large Language Model-assisted question generator to help editors add questions."
         ),
-        L(
-            "Pembahasan dan Evaluasi: Menyediakan pembahasan soal serta informasi hasil pengerjaan untuk membantu siswa mengevaluasi pemahaman.",
-            "Explanations and Evaluation: Provides question explanations and practice results to help students evaluate their understanding."
+
+        features: L(
+        "• Latihan soal: menyediakan mode fleksibel, simulasi, dan remedial untuk menyesuaikan kebutuhan latihan siswa.\n• Try Out: menyediakan latihan dalam format ujian untuk menguji pemahaman dan kemampuan siswa.\n• Bank soal: mengelola soal berdasarkan tujuh subtes dan berbagai topik serta tingkat kesulitan.\n• Evaluasi dan riwayat latihan: membantu siswa melihat hasil pengerjaan dan perkembangan belajar.\n• Gamifikasi: menyediakan XP, poin, dan level untuk mendukung pengalaman belajar yang lebih interaktif.\n• Generator soal AI: membantu editor menghasilkan soal secara otomatis dengan bantuan Large Language Model.",
+        "• Practice questions: provides flexible, simulation, and remedial modes to accommodate students' practice needs.\n• Tryouts: provides exam-style practice to assess students' understanding and abilities.\n• Question bank: manages questions across seven subtests, various topics, and difficulty levels.\n• Evaluation and practice history: helps students review their results and learning progress.\n• Gamification: provides XP, points, and levels to support a more interactive learning experience.\n• AI question generator: helps editors generate questions automatically with the assistance of a Large Language Model."
         ),
-        L(
-            "Riwayat Pengerjaan: Menampilkan daftar aktivitas latihan dan status pengerjaan siswa.",
-            "Practice History: Displays students' practice activities and completion status."
+
+        stack: L(
+        "Platform dikembangkan menggunakan Laravel sebagai framework backend, React.js dan TypeScript untuk pengembangan antarmuka, Tailwind CSS untuk styling, serta PostgreSQL dan Supabase untuk pengelolaan database.",
+        "The platform was developed using Laravel as the backend framework, React.js and TypeScript for frontend development, Tailwind CSS for styling, and PostgreSQL and Supabase for database management."
         ),
-        L(
-            "Perkembangan Belajar: Menampilkan ringkasan perkembangan pengerjaan, hasil tryout, dan penguasaan materi berdasarkan subtes.",
-            "Learning Progress: Displays practice progress, tryout results, and performance summaries across subtests."
-        ),
-        L(
-            "Profil Pengguna: Menyediakan halaman informasi akun dan profil siswa.",
-            "User Profile: Provides a page for student account and profile information."
-        ),
-        L(
-            "Dashboard Admin: Menyediakan tampilan ringkasan data dan akses ke pengelolaan soal.",
-            "Admin Dashboard: Provides data summaries and access to question management."
-        ),
-        L(
-            "Bank Soal: Memungkinkan pengelolaan daftar soal berdasarkan subtes dan informasi soal.",
-            "Question Bank: Supports question management based on subtests and question information."
-        ),
-        L(
-            "Generator Soal AI: Menyediakan fitur untuk membantu proses pembuatan soal melalui antarmuka generator soal.",
-            "AI Question Generator: Provides a feature to assist the question creation process through a question generator interface."
-        )
-        ],
 
         role: L(
-        "Berperan sebagai Project Manager dengan mengoordinasikan anggota tim, menyusun pembagian tugas, memantau progres pengembangan, dan membantu memastikan fitur dikembangkan sesuai kebutuhan proyek.",
-        "Served as Project Manager, coordinating team members, assigning tasks, monitoring development progress, and helping ensure features were developed according to project requirements."
+        "Berperan sebagai Project Manager yang mengoordinasikan tim selama proses pengembangan Edvora.fun. Bertanggung jawab dalam mengatur pembagian tugas, memantau progres pekerjaan, menjaga komunikasi antaranggota, serta terlibat dalam penentuan kebutuhan fitur, pengujian, dan evaluasi platform.",
+        "Served as the Project Manager, coordinating the team throughout the development of Edvora.fun. Responsibilities included assigning tasks, monitoring progress, maintaining team communication, and contributing to feature planning, platform testing, and evaluation."
+        ),
+
+        process: L(
+        "Pengembangan dimulai dengan mengidentifikasi kebutuhan dan kendala siswa dalam persiapan UTBK. Tim kemudian merancang konsep serta fitur platform, dilanjutkan dengan pengembangan website dan integrasi fitur. Setelah platform dapat digunakan, dilakukan pengujian dan evaluasi berdasarkan penggunaan serta masukan pengguna. Hasil evaluasi digunakan sebagai dasar untuk melakukan perbaikan UI/UX, optimasi server dan database, penambahan bank soal, serta pengembangan fitur generator soal berbantuan LLM.",
+        "Development began by identifying students' needs and challenges in preparing for the UTBK. The team then designed the platform concept and features, followed by website development and feature integration. Once the platform was usable, testing and evaluation were conducted based on usage and user feedback. The evaluation results guided improvements to the UI/UX, server and database optimization, question bank expansion, and development of an LLM-assisted question generator."
         ),
 
         challenges: L(
-        "Mengoordinasikan pengerjaan proyek dengan beberapa kebutuhan fitur yang saling berkaitan, membagi pekerjaan antaranggota, serta memastikan proses pengembangan berjalan sesuai rencana.",
-        "Coordinating a project with multiple interconnected features, distributing tasks among team members, and keeping development on track."
-        ),
-
-        outcome: L(
-        "Menghasilkan platform latihan UTBK berbasis web dengan fitur untuk siswa dan pengelolaan soal bagi admin.",
-        "Developed a web-based UTBK practice platform with student-facing features and question management tools for administrators."
+        "Selama pengembangan, tim menghadapi beberapa kendala, antara lain performa aplikasi yang kurang optimal akibat kapasitas RAM VPS yang terbatas dan latensi database Supabase yang sebelumnya berlokasi di Mumbai. Selain itu, terdapat beberapa aspek UI/UX yang perlu diperbaiki serta kendala pada proses upload gambar soal. Tim melakukan upgrade spesifikasi VPS, memindahkan lokasi database ke Singapura, memperbaiki tampilan antarmuka, dan menyempurnakan proses upload soal.",
+        "During development, the team encountered several challenges, including suboptimal application performance due to limited VPS RAM capacity and database latency when Supabase was hosted in Mumbai. Other issues involved UI/UX improvements and difficulties uploading question images. The team addressed these challenges by upgrading the VPS specifications, moving the database location to Singapore, improving the interface, and refining the question upload process."
         )
     }
-    },
+    }
+
 
 
 
