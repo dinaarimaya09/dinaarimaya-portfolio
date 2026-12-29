@@ -404,7 +404,15 @@ dialog img {
    16. PROJECT DETAIL FEATURES
 ================================================== */
 
+/* Jarak judul dan daftar fitur */
+
+.project-detail-features-title {
+  margin-bottom: 8px;
+}
+
 .project-detail-features {
   white-space: pre-line;
-  line-height: 1.8;
+  line-height: 1.4;
+  margin-top: 0;
+  margin-bottom: 20px;
 }

@@ -609,7 +609,10 @@ function detail(project) {
     ${
     DETAIL.map(
         ([key, titleID, titleEN]) => `
-        <h3>${T(titleID, titleEN)}</h3>
+        <h3 class="${key === "features" ? "project-detail-features-title" : ""}">
+        ${T(titleID, titleEN)}
+        </h3>
+
         <p class="${key === "features" ? "project-detail-features" : ""}">
             ${
             t(
