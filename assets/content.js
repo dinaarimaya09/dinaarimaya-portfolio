@@ -883,7 +883,24 @@ const DATA = {
   //   pdf: "File sertifikat"
   // }
 
-  certifications: []
+  certifications: [
+    {
+      name: L(
+        "Fundamental Course: Intro to Software Engineering",
+        "Fundamental Course: Intro to Software Engineering"
+      ),
+      issuer: "RevoU",
+      date: L("Mei 2024", "May 2024"),
+      description: L(
+        "Menyelesaikan kursus dasar Software Engineering dengan proyek akhir berupa website profil/galeri responsif menggunakan HTML, CSS (SCSS & Bootstrap), dan JavaScript.",
+        "Completed a foundational Software Engineering course with a final project building a responsive profile/gallery website using HTML, CSS (SCSS & Bootstrap), and JavaScript."
+      ),
+      credential: "",
+      image: "",
+      verify: "",
+      pdf: ""
+    }
+  ]
 
 
 };
