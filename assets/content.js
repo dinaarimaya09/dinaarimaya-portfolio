@@ -43,7 +43,7 @@ const DATA = {
 
     // Foto profil
     // Isi dengan lokasi file foto, contoh: "assets/profile.jpg"
-    photo: "",
+    photo: "assets/fotoformaldina1.png",
 
     // CV dalam dua bahasa
     cv: {
