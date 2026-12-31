@@ -449,3 +449,10 @@ dialog img {
 .detail-text { margin: 0; }
 .detail-list { margin: 0; padding-left: 20px; }
 .detail-list li { margin-bottom: 6px; }
+
+/* Bingkai foto: kepala timbul di atas bingkai, wajah di tengah */
+.photo-frame { position: relative; justify-self: center; align-self: center; width: min(100%, 390px); aspect-ratio: 4 / 5; }
+.photo-frame::before { content: ""; position: absolute; inset: 14% 16px 16px 0; background: linear-gradient(135deg, #DBEAFE 70%, #C7DBFD 70%); border: 6px solid #FFFFFF; box-shadow: 16px 16px 0 var(--blue); }
+.photo-frame > div { position: absolute; inset: 0 16px 22px 0; overflow: hidden; }
+.photo-frame img { position: absolute; top: 0; left: 50%; height: 118%; width: auto; max-width: none; transform: translateX(-49.9%); filter: drop-shadow(0 8px 14px rgba(15, 23, 42, .25)); }
+@media (max-width: 799px) { .photo-frame { width: min(88%, 340px); margin-bottom: 40px; } }

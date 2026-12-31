@@ -231,7 +231,7 @@ function home() {
 
         ${
           profile.photo
-            ? `<img class="photo" src="${profile.photo}" alt="${profile.name}">`
+            ? `<div class="photo-frame"><div><img src="${profile.photo}" alt="${profile.name}"></div></div>`
             : `<div class="photo">${T(
                 "Foto profil Anda",
                 "Your profile photo"
