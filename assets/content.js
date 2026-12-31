@@ -14,8 +14,8 @@
 const L = (id, en) => ({ id, en });
 
 const TBA = L(
-  "[Lengkapi data ini]",
-  "[Add this information]"
+  "Detail segera hadir.",
+  "Details coming soon."
 );
 
 
@@ -71,7 +71,7 @@ const DATA = {
   social: {
     GitHub: "https://github.com/dinaarimaya",
     LinkedIn: "https://www.linkedin.com/in/dinaarimaya",
-    Email: "arimayadina3@gmail.com",
+    Email: "mailto:arimayadina3@gmail.com",
     Instagram: "https://www.instagram.com/dinaarimayaa"
   },
 
@@ -323,7 +323,7 @@ const DATA = {
         "Ketua Divisi Sosial Kemasyarakatan",
         "Head of Social and Community Affairs Division"
       ),
-      period: "2026 (Januari – November)",
+      period: L("2026 (Januari – November)", "2026 (January – November)"),
 
       desc: L(
         "Bertanggung jawab dalam mengarahkan dan mengoordinasikan anggota Divisi Sosial Kemasyarakatan dalam menjalankan kegiatan sosial dan pengabdian masyarakat.",
@@ -365,7 +365,7 @@ const DATA = {
         "Sekretaris Umum | Kabinet Pradana Tara 2027",
         "General Secretary | Pradana Tara Cabinet 2027"
       ),
-      period: "Desember 2026 – Sekarang",
+      period: L("Desember 2026 – Sekarang", "December 2026 – Present"),
 
       desc: L(
         "Bertanggung jawab dalam mengelola administrasi dan kesekretariatan organisasi untuk mendukung kelancaran kegiatan serta pelaksanaan program kerja BEM FT UM.",
@@ -732,7 +732,7 @@ const DATA = {
 
       categories: [],
 
-      label: "[Kategori proyek]",
+      label: "",
 
       desc: TBA,
 
@@ -885,16 +885,10 @@ const DATA = {
 
   certifications: [
     {
-      name: L(
-        "Fundamental Course: Intro to Software Engineering",
-        "Fundamental Course: Intro to Software Engineering"
-      ),
+      name: "Fundamental Course: Intro to Software Engineering",
       issuer: "RevoU",
       date: L("Mei 2024", "May 2024"),
-      description: L(
-        "Menyelesaikan kursus dasar Software Engineering dengan proyek akhir berupa website profil/galeri responsif menggunakan HTML, CSS (SCSS & Bootstrap), dan JavaScript.",
-        "Completed a foundational Software Engineering course with a final project building a responsive profile/gallery website using HTML, CSS (SCSS & Bootstrap), and JavaScript."
-      ),
+      description: L("Menyelesaikan kursus dasar Software Engineering dengan proyek akhir website profil & galeri responsif menggunakan HTML, CSS (SCSS & Bootstrap), dan JavaScript.", "Completed an introductory Software Engineering course with a final project: a responsive profile and gallery website using HTML, CSS (SCSS & Bootstrap), and JavaScript."),
       credential: "",
       image: "",
       verify: "",

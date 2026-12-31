@@ -74,14 +74,14 @@ const social = () =>
   Object.entries(DATA.social)
     .map(([name, url]) =>
       url
-        ? `<a href="${url}" target="_blank" rel="noopener">${name}</a>`
+        ? `<a href="${name === "Email" && !url.startsWith("mailto:") ? "mailto:" + url : url}" target="_blank" rel="noopener">${name}</a>`
         : `<span class="tag">${name}: ${T("belum diisi", "not set")}</span>`
     )
     .join(" ");
 
 // Membuat struktur section
 const sec = (id, title, subtitle, body) =>
-  `
+  !body.trim() ? "" : `
     <section id="${id}">
       <h2>${title}</h2>
       <p class="sub">${subtitle}</p>
@@ -90,15 +90,7 @@ const sec = (id, title, subtitle, body) =>
   `;
 
 // Tampilan ketika belum ada data
-const empty = () =>
-  `
-    <div class="card">
-      ${T(
-        "Belum ada data. Tambahkan di assets/content.js.",
-        "Nothing here yet. Add it in assets/content.js."
-      )}
-    </div>
-  `;
+const empty = () => "";
 
 // Menampilkan gambar proyek atau placeholder
 const shot = (src, alt) =>
@@ -164,7 +156,7 @@ function home() {
     "Artificial Intelligence",
     "Machine Learning",
     "Research & Innovation"
-  ];
+  ].filter((c) => c === "All" || DATA.projects.some((p) => p.categories.includes(c)));
 
   // Filter proyek berdasarkan kategori yang dipilih
   const projects = DATA.projects.filter(
@@ -223,6 +215,7 @@ function home() {
                 ["Tahun pengalaman", "Years of experience", stats.years],
                 ["Teknologi", "Technologies", stats.tech]
               ]
+                .filter((item) => item[2])
                 .map(
                   (item) => `
                     <div>
@@ -308,13 +301,7 @@ function home() {
             .join("")}
         </div>
 
-        <h3 style="margin-top:28px">
-          ${T("Sedang dipelajari", "Currently learning")}
-        </h3>
-
-        <div class="row">
-          ${tags(DATA.learning) || t(TBA)}
-        </div>
+        ${DATA.learning.length ? `<h3 style="margin-top:28px">${T("Sedang dipelajari", "Currently learning")}</h3><div class="row">${tags(DATA.learning)}</div>` : ""}
       `
     )
 
@@ -380,15 +367,7 @@ function home() {
                     <p>${t(project.desc)}</p>
 
                     <div class="row">
-                      ${
-                        tags(project.stack) ||
-                        `<span class="tag">
-                          ${T(
-                            "Teknologi: belum diisi",
-                            "Stack: not set"
-                          )}
-                        </span>`
-                      }
+                      ${tags(project.stack)}
                     </div>
 
                     <a class="btn" href="#p-${project.slug}">
@@ -507,7 +486,7 @@ function home() {
     + sec(
       "certifications",
       T("Sertifikasi & Pencapaian", "Certifications & Achievements"),
-      T("Klik untuk memperbesar.", "Click to enlarge."),
+      T("Klik untuk melihat detail.", "Click to see details."),
       DATA.certifications.length
         ? `
             <div class="grid">
@@ -517,7 +496,8 @@ function home() {
                     <button class="card" data-c="${index}">
                       <b>${t(certification.name)}</b>
                       <br>
-                      ${certification.issuer}, ${certification.date}
+                      ${certification.issuer}, ${t(certification.date)}
+                      <p>${t(certification.description)}</p>
                     </button>
                   `
                 )
@@ -591,6 +571,11 @@ function home() {
 ========================================================= */
 
 // Menampilkan halaman detail masing-masing proyek
+const body = (text) =>
+  text.includes("•")
+    ? `<ul class="detail-list">${text.split("•").map((x) => x.trim()).filter(Boolean).map((x) => `<li>${x}</li>`).join("")}</ul>`
+    : `<p class="detail-text">${text}</p>`;
+
 function detail(project) {
   return `
     <section>
@@ -606,31 +591,10 @@ function detail(project) {
       ${shot(project.image, project.name)}
 
       
-    ${
-    DETAIL.map(
-        ([key, titleID, titleEN]) => `
-        <h3 class="${key === "features" ? "project-detail-features-title" : ""}">
-        ${T(titleID, titleEN)}
-        </h3>
-
-        <p class="${key === "features" ? "project-detail-features" : ""}">
-            ${
-            t(
-                project.detail[key] ||
-                (
-                key === "overview"
-                    ? p.desc
-                    : key === "stack" && p.stack.length
-                    ? p.stack.join(", ")
-                    : TBA
-                )
-            )
-            }
-        </p>
-        `
-    ).join("")
-    }
-
+    ${DETAIL
+      .filter(([k]) => project.detail[k] || k === "overview" || (k === "stack" && project.stack.length))
+      .map(([k, id, en]) => `<h3 class="detail-title">${T(id, en)}</h3>${body(t(project.detail[k] || (k === "overview" ? project.desc : project.stack.join(", "))))}`)
+      .join("")}
 
       <h3>${T("Galeri", "Gallery")}</h3>
 
@@ -640,7 +604,7 @@ function detail(project) {
             ? project.gallery
             : [""]
           )
-            .map((image) => shot(image, project.name))
+            .map((image) => image ? `<a href="${image}" target="_blank" rel="noopener">${shot(image, project.name)}</a>` : "")
             .join("")
         }
       </div>
@@ -650,13 +614,13 @@ function detail(project) {
         ${
           project.demo
             ? `<a class="btn" href="${project.demo}">Live Demo</a>`
-            : `<span class="tag">Demo: ${t(TBA)}</span>`
+            : ""
         }
 
         ${
           project.repo
             ? `<a class="btn alt" href="${project.repo}">GitHub</a>`
-            : `<span class="tag">GitHub: ${t(TBA)}</span>`
+            : ""
         }
 
       </div>
@@ -680,6 +644,8 @@ function render() {
     (item) => "#p-" + item.slug === location.hash
   );
 
+  const menuItems = NAV.filter(([id]) => !Array.isArray(DATA[id]) || DATA[id].length);
+
   // Mengatur bahasa halaman
   document.documentElement.lang = lang;
 
@@ -691,7 +657,7 @@ function render() {
   $("#talk").textContent = T("Mari Berdiskusi", "Let’s Talk");
 
   // Membuat navigasi
-  $("nav").innerHTML = NAV
+  $("nav").innerHTML = menuItems
     .map(
       (item) => `
         <a href="#${item[0]}">
@@ -715,7 +681,7 @@ function render() {
     </p>
 
     <p>
-      ${NAV
+      ${menuItems
         .map(
           (item) => `
             <a href="#${item[0]}">
@@ -868,9 +834,9 @@ document.addEventListener("click", (event) => {
       }
 
       <p>
-        ${certification.issuer}, ${certification.date}
+        ${certification.issuer}, ${t(certification.date)}
         <br>
-        ID: ${certification.credential || "-"}
+        ${certification.credential ? "ID: " + certification.credential : t(certification.description)}
       </p>
 
       ${
@@ -925,9 +891,12 @@ document.addEventListener("submit", async (event) => {
 
   // Memeriksa konfigurasi endpoint
   if (!DATA.formEndpoint) {
+    const to = DATA.social.Email.replace("mailto:", "");
+    location.href = `mailto:${to}?subject=${encodeURIComponent(data.get("subject"))}&body=${encodeURIComponent(data.get("message") + "\n\n" + data.get("name") + " (" + data.get("email") + ")")}`;
+
     status.textContent = T(
-      "Pesan belum terkirim: layanan formulir belum dikonfigurasi.",
-      "Message not sent: the form service is not configured yet."
+      "Membuka aplikasi email Anda. Tekan kirim di sana. Jika tidak terbuka, kirim ke " + to,
+      "Opening your email app. Press send there. If nothing opens, write to " + to
     );
 
     return;
